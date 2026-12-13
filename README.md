@@ -127,7 +127,7 @@ fast-dirpy get https://www.bilibili.com/video/BV1TSPeeGE35
 if you have set your proxy config in `fast-dirpy.config.ts`, you can omit proxy parameters:
 
 ```shell
-fast-dirpy get https\://www.youtube.com/watch\?v\=6c28qWDMPBA
+fast-dirpy get https://www.youtube.com/watch?v=6c28qWDMPBA
 ```
 
 #### Download Video
@@ -218,7 +218,7 @@ await ugoira([{
 To run single test case in Vitest, using:
 
 ```shell
-pnpm run test src/test/xxx.test.ts:<line_number>
+bun run test src/test/xxx.test.ts:<line_number>
 ```
 
 ## License
