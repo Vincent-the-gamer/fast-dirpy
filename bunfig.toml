@@ -1,0 +1,6 @@
+[install]
+minimumReleaseAgeExcludes = [
+    "@types/node@25.9.2 || 26.6.2",
+    "eslint@10.11.0 || 10.15.0",
+    "@eslint/config-array@0.23.6",
+]
